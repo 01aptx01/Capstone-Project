@@ -6,7 +6,7 @@
 [![Flask](https://img.shields.io/badge/Backend-Flask-lightgrey?logo=flask)](https://flask.palletsprojects.com/)
 [![Payment](https://img.shields.io/badge/Payment-Omise-blue)](https://www.omise.co/)
 
-A modern, production-ready Smart Vending Machine architecture featuring a **Next.js** touchscreen interface, a **Flask** microservice backend, **MySQL** inventory management, and a **Hardware Agent** for Raspberry Pi GPIO control. Integrated with **Omise** for secure Credit Card and PromptPay (QR) payments.
+A Smart Vending Machine prototype featuring a **Next.js** touchscreen interface, a **Flask** microservice backend, **MySQL** inventory management, and a **Hardware Agent** for Raspberry Pi GPIO control. Integrated with **Omise** for secure Credit Card and PromptPay (QR) payments.
 
 ---
 
